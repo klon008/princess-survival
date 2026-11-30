@@ -1,13 +1,13 @@
 {
   "game": "Princess Survival",
-  "version": "1.0.73",
+  "version": "1.0.74",
   "channel": "stable",
-  "publishedAt": "2026-11-29T14:17:49.6679940Z",
-  "zip": "PrincessSurvival-1.0.73-win64.zip",
-  "sizeBytes": 464549271,
-  "sha256": "d369bfc746580789ad28ff0cab94400ee8b1535031dd723aa457c084360b60c1",
+  "publishedAt": "2026-11-30T16:32:39.0060061Z",
+  "zip": "PrincessSurvival-1.0.74-win64.zip",
+  "sizeBytes": 465878477,
+  "sha256": "3c568d8019efdf2b5d476e2fb4e8294f044c7d9b62f5374dec0ea2ae0dffe317",
   "exe": "Princess Survival.exe",
-  "notes": "Балансировка Венценосца Затмения\n\nИзменено\n• Босс теперь не крадет с вас предметы при убийстве.\n• Босс теперь получает в 2 раза больше урона при разбитой броне, полученной с механики босса.\n• Босс теперь имеет повышенную в 2 раза длительность дебафа разбитой брони, полученной с механики босса.\n• Босс теперь начинает накапливать Фиолетовую Энергию в Черном Солнце за ранее (за одну механику) до использования Чёрного Луча, чтобы вы могли спланировать когда вам бежать к линзе.",
+  "notes": "Обновление звуков и закрытие тех. долга",
   "repo": "klon008/princess-survival",
-  "downloadUrl": "https://github.com/klon008/princess-survival/releases/download/v1.0.73/PrincessSurvival-1.0.73-win64.zip"
+  "downloadUrl": "https://github.com/klon008/princess-survival/releases/download/v1.0.74/PrincessSurvival-1.0.74-win64.zip"
 }
