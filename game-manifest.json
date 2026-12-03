@@ -1,13 +1,13 @@
 {
   "game": "Princess Survival",
-  "version": "1.0.75",
+  "version": "1.0.76",
   "channel": "stable",
-  "publishedAt": "2026-12-02T06:10:57.2857174Z",
-  "zip": "PrincessSurvival-1.0.75-win64.zip",
-  "sizeBytes": 465912470,
-  "sha256": "059a3653c36c341242ab1242f608c959159c2bd50c75366234512832d8aa0f72",
+  "publishedAt": "2026-12-03T11:57:53.0645728Z",
+  "zip": "PrincessSurvival-1.0.76-win64.zip",
+  "sizeBytes": 479721136,
+  "sha256": "341796b1a40b8c556ce585dae0b0b37dc02e1a3539e03c72ae8eddb41363a4f0",
   "exe": "Princess Survival.exe",
-  "notes": "Релиз босса и недельного рейда\n\nИзменено\n• Недельный босс готов. Награды прописаны.\n• Остался тех долг по нему по звукам. Чуть позже будет реализовано.",
+  "notes": "Первичная версия Рыбалки.",
   "repo": "klon008/princess-survival",
-  "downloadUrl": "https://github.com/klon008/princess-survival/releases/download/v1.0.75/PrincessSurvival-1.0.75-win64.zip"
+  "downloadUrl": "https://github.com/klon008/princess-survival/releases/download/v1.0.76/PrincessSurvival-1.0.76-win64.zip"
 }
