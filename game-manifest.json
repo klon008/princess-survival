@@ -1,13 +1,13 @@
 {
   "game": "Princess Survival",
-  "version": "1.0.77",
+  "version": "1.0.78",
   "channel": "stable",
-  "publishedAt": "2026-12-03T21:55:23.9544142Z",
-  "zip": "PrincessSurvival-1.0.77-win64.zip",
-  "sizeBytes": 484530225,
-  "sha256": "e55dc3cd318da6bfc6dd3c8e61fe215dd659cddeb1e7db0def9d756e75319434",
+  "publishedAt": "2026-12-04T16:30:58.3201527Z",
+  "zip": "PrincessSurvival-1.0.78-win64.zip",
+  "sizeBytes": 485660450,
+  "sha256": "fdc1bfe246114018ea2aca43c1e3f4c98786e88ceedba41112e13ac4fb2db771",
   "exe": "Princess Survival.exe",
-  "notes": "Большие правки Пляжа.\n\nИзменено\n• При открытии победного портала боевые эффекты Таро теперь немедленно прекращаются по всей арене.\n• На Пляж добавлены крабы и рыбы-клоуны.\n• Исправлены проблемы с рывками движения на Пляже.\n• Добавлены два новых героя в тестовом режиме. Баланс не проверялся; на тестовом стенде подтверждена только работоспособность. Также известно о наблюдаемых просадках FPS. Работа над новыми героями ведется активно.\n• Поправил АБУЗЫ рыбалки. Ввёл кд между забросами, чтобы случайно после вываживания не тратить доп. наживку.",
+  "notes": "Ап Архимага\n\nИзменено\n• Сильный ребаланс Архимага, теперь его можно пробовать.\n• Новый скин Валькирии.\n• Малый бафф Демонолога, еще не играбелен, но концепция уже вырисовывается.",
   "repo": "klon008/princess-survival",
-  "downloadUrl": "https://github.com/klon008/princess-survival/releases/download/v1.0.77/PrincessSurvival-1.0.77-win64.zip"
+  "downloadUrl": "https://github.com/klon008/princess-survival/releases/download/v1.0.78/PrincessSurvival-1.0.78-win64.zip"
 }
