@@ -1,13 +1,13 @@
 {
   "game": "Princess Survival",
-  "version": "1.0.79",
+  "version": "1.0.80",
   "channel": "stable",
-  "publishedAt": "2026-12-05T05:02:57.7749846Z",
-  "zip": "PrincessSurvival-1.0.79-win64.zip",
-  "sizeBytes": 486141218,
-  "sha256": "fad4210b281fe62af7ca32e590b2ef2bbf04ce953e02c55f4b3e629bd51daa52",
+  "publishedAt": "2026-12-06T08:58:23.1139885Z",
+  "zip": "PrincessSurvival-1.0.80-win64.zip",
+  "sizeBytes": 521829059,
+  "sha256": "92ea63107f72693706b529484646b1e0c263c3bd0de60e7bc744d9b1e7b6d4a0",
   "exe": "Princess Survival.exe",
-  "notes": "Попытка исправить баг текстур врагов\n\nИзменено\n• Помимо этого поправил рыбалку.\n• Прикрыл явные абузы рыбалки.\n• Добавил в магазин предметы по слотам.\n• Микробалансные правки Архимага.",
+  "notes": "Реализация быстрого забега\n\nИзменено\n• Ребалансы Архимага и Демонолога.\n• Новый режим игры.\n• Починил Аукцион.",
   "repo": "klon008/princess-survival",
-  "downloadUrl": "https://github.com/klon008/princess-survival/releases/download/v1.0.79/PrincessSurvival-1.0.79-win64.zip"
+  "downloadUrl": "https://github.com/klon008/princess-survival/releases/download/v1.0.80/PrincessSurvival-1.0.80-win64.zip"
 }
