@@ -1,13 +1,13 @@
 {
   "game": "Princess Survival",
-  "version": "1.0.81",
+  "version": "1.0.82",
   "channel": "stable",
-  "publishedAt": "2026-12-07T03:14:43.4156210Z",
-  "zip": "PrincessSurvival-1.0.81-win64.zip",
-  "sizeBytes": 537161222,
-  "sha256": "9655b9373431c61f2c56a16575650a2a88256571207648b65051a99d025d98dc",
+  "publishedAt": "2026-12-07T14:05:14.0271655Z",
+  "zip": "PrincessSurvival-1.0.82-win64.zip",
+  "sizeBytes": 537165269,
+  "sha256": "f164978a13d022799ed7a7956a125dbba4f4613d478b4aebbfb21e2efcb845c4",
   "exe": "Princess Survival.exe",
-  "notes": "Лига дверей\n\nИзменено\n• Реализована лига дверей.\n• Реализован Ластик короля. И его продажа на аукционе.\n• Переработан диалог с Руваном.\n• Переработаны Таро.\n• Небольшой реворк Архимага.\n• Улучшение Quality of Life.\n• Добавлены ачивки.",
+  "notes": "Хотфиксы Лиги Дверей\n\nИзменено\n• Поправил карты над дверями.\n• Проблему с сохранением и загрузкой Лиги дверей не решил. Ctrl+Click по банеру позволит запустить новый забег.\n• Небольшие правки текста.\n• Ввёл логирование ошибок Лиги Дверей.",
   "repo": "klon008/princess-survival",
-  "downloadUrl": "https://github.com/klon008/princess-survival/releases/download/v1.0.81/PrincessSurvival-1.0.81-win64.zip"
+  "downloadUrl": "https://github.com/klon008/princess-survival/releases/download/v1.0.82/PrincessSurvival-1.0.82-win64.zip"
 }
