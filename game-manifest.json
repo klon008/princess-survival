@@ -1,13 +1,13 @@
 {
   "game": "Princess Survival",
-  "version": "1.0.82",
+  "version": "1.0.83",
   "channel": "stable",
-  "publishedAt": "2026-12-07T14:05:14.0271655Z",
-  "zip": "PrincessSurvival-1.0.82-win64.zip",
-  "sizeBytes": 537165269,
-  "sha256": "f164978a13d022799ed7a7956a125dbba4f4613d478b4aebbfb21e2efcb845c4",
+  "publishedAt": "2026-12-07T16:52:49.1419775Z",
+  "zip": "PrincessSurvival-1.0.83-win64.zip",
+  "sizeBytes": 537166720,
+  "sha256": "938c843ae6409ddb59497673317550fd1279db703815cc7742fa03d9b9d0ec9b",
   "exe": "Princess Survival.exe",
-  "notes": "Хотфиксы Лиги Дверей\n\nИзменено\n• Поправил карты над дверями.\n• Проблему с сохранением и загрузкой Лиги дверей не решил. Ctrl+Click по банеру позволит запустить новый забег.\n• Небольшие правки текста.\n• Ввёл логирование ошибок Лиги Дверей.",
+  "notes": "QoA\n\nИзменено\n• Улучшения лиги двирей",
   "repo": "klon008/princess-survival",
-  "downloadUrl": "https://github.com/klon008/princess-survival/releases/download/v1.0.82/PrincessSurvival-1.0.82-win64.zip"
+  "downloadUrl": "https://github.com/klon008/princess-survival/releases/download/v1.0.83/PrincessSurvival-1.0.83-win64.zip"
 }
