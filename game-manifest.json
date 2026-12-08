@@ -1,13 +1,13 @@
 {
   "game": "Princess Survival",
-  "version": "1.0.84",
+  "version": "1.0.85",
   "channel": "stable",
-  "publishedAt": "2026-12-07T17:44:25.4541778Z",
-  "zip": "PrincessSurvival-1.0.84-win64.zip",
-  "sizeBytes": 537169867,
-  "sha256": "2d4f35f00929c1ab3b9f09f55d971cc729b66a857d6cfa987419076196940235",
+  "publishedAt": "2026-12-08T01:41:46.3077944Z",
+  "zip": "PrincessSurvival-1.0.85-win64.zip",
+  "sizeBytes": 544153217,
+  "sha256": "4e4e5c6522cf4619d7b92bbd95724982a8fe20a17f94034c99e9841bed0b9f4a",
   "exe": "Princess Survival.exe",
-  "notes": "Hotfix сохранений Лиги дверей",
+  "notes": "Фикс багов\n\nИзменено\n• Добавил Таро.\n• Добавил Зелий.\n• Много фиксов явных багов.",
   "repo": "klon008/princess-survival",
-  "downloadUrl": "https://github.com/klon008/princess-survival/releases/download/v1.0.84/PrincessSurvival-1.0.84-win64.zip"
+  "downloadUrl": "https://github.com/klon008/princess-survival/releases/download/v1.0.85/PrincessSurvival-1.0.85-win64.zip"
 }
