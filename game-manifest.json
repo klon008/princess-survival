@@ -1,13 +1,13 @@
 {
   "game": "Princess Survival",
-  "version": "1.0.85",
+  "version": "1.0.86",
   "channel": "stable",
-  "publishedAt": "2026-12-08T01:41:46.3077944Z",
-  "zip": "PrincessSurvival-1.0.85-win64.zip",
-  "sizeBytes": 544153217,
-  "sha256": "4e4e5c6522cf4619d7b92bbd95724982a8fe20a17f94034c99e9841bed0b9f4a",
+  "publishedAt": "2026-12-08T23:39:53.4482341Z",
+  "zip": "PrincessSurvival-1.0.86-win64.zip",
+  "sizeBytes": 637492544,
+  "sha256": "616a1fcd5ba586656b77bfffd6e01d7680e1e74cc8d27ba481ddb6ac600ec0f5",
   "exe": "Princess Survival.exe",
-  "notes": "Фикс багов\n\nИзменено\n• Добавил Таро.\n• Добавил Зелий.\n• Много фиксов явных багов.",
+  "notes": "Сюжетная арка рувана\n\nИзменено\n• Сильный Павер Ап Барьера Госпожи Ночи.\n• Реворк сумонов.\n• Фикс критического бага.\n• Ослабление Крысиного короля.\n• Переименовал дебаф Крысиного короля в \"Некроз\", снизил длительность вдвое.\n• Добавлен материал крафта \"Чернильная железа\", позволяет производить рерол Тира мода предмета.",
   "repo": "klon008/princess-survival",
-  "downloadUrl": "https://github.com/klon008/princess-survival/releases/download/v1.0.85/PrincessSurvival-1.0.85-win64.zip"
+  "downloadUrl": "https://github.com/klon008/princess-survival/releases/download/v1.0.86/PrincessSurvival-1.0.86-win64.zip"
 }
