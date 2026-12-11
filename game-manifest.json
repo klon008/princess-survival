@@ -1,13 +1,13 @@
 {
   "game": "Princess Survival",
-  "version": "1.0.88",
+  "version": "1.0.89",
   "channel": "stable",
-  "publishedAt": "2026-12-10T11:39:11.2397342Z",
-  "zip": "PrincessSurvival-1.0.88-win64.zip",
-  "sizeBytes": 638360065,
-  "sha256": "2fbfe1462bd21ea1e266660ca0bc80bbc1e119f9ee5421b05b5dac8cabc2be20",
+  "publishedAt": "2026-12-11T23:22:11.5309036Z",
+  "zip": "PrincessSurvival-1.0.89-win64.zip",
+  "sizeBytes": 637983271,
+  "sha256": "ad78d855bacae0b9fc5f2432d26bf31b40533bdc127ed8749c86726045f82b77",
   "exe": "Princess Survival.exe",
-  "notes": "Убрал обереги из лута\n\nИзменено\n• Трофейная рыбалка - включена по умолчанию.\n• Переработал некоторые GUI.\n• QoL добавлено.\n• Реворк демонолога.\n• Волшебнице переработал Магическую стрелу.\n• Добавил Жертвенные обереги в магазин Рувану.\n• Новый скин Волшебницы.",
+  "notes": "Обновление движка\n\nИзменено\n• Обновлен Движок игры.\n• Изменён баланс модов предметов.",
   "repo": "klon008/princess-survival",
-  "downloadUrl": "https://github.com/klon008/princess-survival/releases/download/v1.0.88/PrincessSurvival-1.0.88-win64.zip"
+  "downloadUrl": "https://github.com/klon008/princess-survival/releases/download/v1.0.89/PrincessSurvival-1.0.89-win64.zip"
 }
