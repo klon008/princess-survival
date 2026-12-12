@@ -1,13 +1,13 @@
 {
   "game": "Princess Survival",
-  "version": "1.0.89",
+  "version": "1.0.90",
   "channel": "stable",
-  "publishedAt": "2026-12-11T23:22:11.5309036Z",
-  "zip": "PrincessSurvival-1.0.89-win64.zip",
-  "sizeBytes": 637983271,
-  "sha256": "ad78d855bacae0b9fc5f2432d26bf31b40533bdc127ed8749c86726045f82b77",
+  "publishedAt": "2026-12-12T04:18:20.5403260Z",
+  "zip": "PrincessSurvival-1.0.90-win64.zip",
+  "sizeBytes": 650814635,
+  "sha256": "8cc1da8d5e6f574fa0bad42467e1e1245a9ec4e2cf430bae63e32879d9d393f7",
   "exe": "Princess Survival.exe",
-  "notes": "Обновление движка\n\nИзменено\n• Обновлен Движок игры.\n• Изменён баланс модов предметов.",
+  "notes": "Хотфикс\n\nИзменено\n• Переработал талант Гончим Демолога. Теперь он не ломает геймплей.\n• Повысил моду \"Восхождения\" на предметах кап с 45% до 65%",
   "repo": "klon008/princess-survival",
-  "downloadUrl": "https://github.com/klon008/princess-survival/releases/download/v1.0.89/PrincessSurvival-1.0.89-win64.zip"
+  "downloadUrl": "https://github.com/klon008/princess-survival/releases/download/v1.0.90/PrincessSurvival-1.0.90-win64.zip"
 }
