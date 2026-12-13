@@ -1,13 +1,13 @@
 {
   "game": "Princess Survival",
-  "version": "1.0.91",
+  "version": "1.0.92",
   "channel": "stable",
-  "publishedAt": "2026-12-12T17:47:45.3807121Z",
-  "zip": "PrincessSurvival-1.0.91-win64.zip",
-  "sizeBytes": 669682645,
-  "sha256": "d76534e1c8a99ea20583a50bbd2161255a7d3bc7376b002d602f2915bb6d891c",
+  "publishedAt": "2026-12-13T07:13:48.2025499Z",
+  "zip": "PrincessSurvival-1.0.92-win64.zip",
+  "sizeBytes": 673026725,
+  "sha256": "1400a444d18d5a161383d67c25012a2e99e70d18d61f14240cc143d9fe9455da",
   "exe": "Princess Survival.exe",
-  "notes": "Новый Сценарий\n\nИзменено\n• Добавлен тестовый сценарий \"Сердце богини\"",
+  "notes": "Улучшение баланса Сердца богини",
   "repo": "klon008/princess-survival",
-  "downloadUrl": "https://github.com/klon008/princess-survival/releases/download/v1.0.91/PrincessSurvival-1.0.91-win64.zip"
+  "downloadUrl": "https://github.com/klon008/princess-survival/releases/download/v1.0.92/PrincessSurvival-1.0.92-win64.zip"
 }
