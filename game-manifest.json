@@ -1,13 +1,13 @@
 {
   "game": "Princess Survival",
-  "version": "1.0.92",
+  "version": "1.0.93",
   "channel": "stable",
-  "publishedAt": "2026-12-13T07:13:48.2025499Z",
-  "zip": "PrincessSurvival-1.0.92-win64.zip",
-  "sizeBytes": 673026725,
-  "sha256": "1400a444d18d5a161383d67c25012a2e99e70d18d61f14240cc143d9fe9455da",
+  "publishedAt": "2026-12-14T06:33:33.1995352Z",
+  "zip": "PrincessSurvival-1.0.93-win64.zip",
+  "sizeBytes": 675321464,
+  "sha256": "b0d0205e5500fb97bd26ec46ba3e303bab476e98d53b04d59d6c1f9b68fe6f94",
   "exe": "Princess Survival.exe",
-  "notes": "Улучшение баланса Сердца богини",
+  "notes": "Приглашение к Кармине\n\nИзменено\n• Препатч к финальному контенту.\n• Обновление закрыло порядка 190 проблем memory leak.\n• Так же содержит код исправляющий ошибки в сетевом режиме.",
   "repo": "klon008/princess-survival",
-  "downloadUrl": "https://github.com/klon008/princess-survival/releases/download/v1.0.92/PrincessSurvival-1.0.92-win64.zip"
+  "downloadUrl": "https://github.com/klon008/princess-survival/releases/download/v1.0.93/PrincessSurvival-1.0.93-win64.zip"
 }
