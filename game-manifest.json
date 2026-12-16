@@ -1,13 +1,13 @@
 {
   "game": "Princess Survival",
-  "version": "1.0.93",
+  "version": "1.0.94",
   "channel": "stable",
-  "publishedAt": "2026-12-14T06:33:33.1995352Z",
-  "zip": "PrincessSurvival-1.0.93-win64.zip",
+  "publishedAt": "2026-12-16T03:34:53.4440623Z",
+  "zip": "PrincessSurvival-1.0.94-win64.zip",
   "sizeBytes": 675321464,
   "sha256": "b0d0205e5500fb97bd26ec46ba3e303bab476e98d53b04d59d6c1f9b68fe6f94",
   "exe": "Princess Survival.exe",
-  "notes": "Приглашение к Кармине\n\nИзменено\n• Препатч к финальному контенту.\n• Обновление закрыло порядка 190 проблем memory leak.\n• Так же содержит код исправляющий ошибки в сетевом режиме.",
+  "notes": "Учебная версия Кармины\n\nИзменено\n• Выполните цпочку квестов и откроется доступ к Учебной версии Финального босса",
   "repo": "klon008/princess-survival",
-  "downloadUrl": "https://github.com/klon008/princess-survival/releases/download/v1.0.93/PrincessSurvival-1.0.93-win64.zip"
+  "downloadUrl": "https://github.com/klon008/princess-survival/releases/download/v1.0.94/PrincessSurvival-1.0.94-win64.zip"
 }
