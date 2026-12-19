@@ -1,13 +1,13 @@
 {
   "game": "Princess Survival",
-  "version": "1.0.97",
+  "version": "1.0.98",
   "channel": "stable",
-  "publishedAt": "2026-12-18T18:58:37.9198734Z",
-  "zip": "PrincessSurvival-1.0.97-win64.zip",
-  "sizeBytes": 797114023,
-  "sha256": "d5f2c09900b1be2bba7a224dd68d3cb714bca9e7d9dc27c73f1630c2f104b5e9",
+  "publishedAt": "2026-12-19T11:46:09.6691211Z",
+  "zip": "PrincessSurvival-1.0.98-win64.zip",
+  "sizeBytes": 801422191,
+  "sha256": "2bbc1c6763ef0db1a24c56df0dc8ecb07689cc7bcdf60acc51f2a6525615215b",
   "exe": "Princess Survival.exe",
-  "notes": "Большой патч\n\nИзменено\n• Новая музыка.\n• Новые визуальные комнаты в лабиринте.\n• Распыление желтых вещей.\n• Кастомный курсор.\n• Новые ачивки.\n• Новые иконки.\n• UI/UX доработки.\n• Микро ребалансы.",
+  "notes": "Хотфикс\n\nИзменено\n• Рыбалка ослаблена. Больше не приносит горы золота. Однако теперь встретить Супертрофей превышающий максимальный вес рыбы можно чаще.\n• Теперь Перламутры можно купить у Рувана за Дублоны.\n• Добавил дополнительный спавн рыб, если вы закинули прикорм в подходящем месте.\n• Скорректировал анимации и поведение рыб.\n• Переработал иконки.\n• Пофиксил сетевой баг, который не позволял начать новую сетевую игру, если вы покинули старую.",
   "repo": "klon008/princess-survival",
-  "downloadUrl": "https://github.com/klon008/princess-survival/releases/download/v1.0.97/PrincessSurvival-1.0.97-win64.zip"
+  "downloadUrl": "https://github.com/klon008/princess-survival/releases/download/v1.0.98/PrincessSurvival-1.0.98-win64.zip"
 }
