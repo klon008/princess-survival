@@ -1,13 +1,13 @@
 {
   "game": "Princess Survival",
-  "version": "1.1.00",
+  "version": "1.1.01",
   "channel": "stable",
-  "publishedAt": "2026-12-20T12:40:40.4645375Z",
-  "zip": "PrincessSurvival-1.1.00-win64.zip",
-  "sizeBytes": 652813309,
-  "sha256": "baa5458c59e8f416134eb6c92ad928202cd3ba354ce00ce6d0fd4f7bbeed71d7",
+  "publishedAt": "2026-12-21T12:36:03.0925412Z",
+  "zip": "PrincessSurvival-1.1.01-win64.zip",
+  "sizeBytes": 653633798,
+  "sha256": "91b1ec9c8448b43940ba1d2056a169fac9e71bc7ada084bdf6873e91f7e91771",
   "exe": "Princess Survival.exe",
-  "notes": "English language\n\nИзменено\n• Добавлена поддержка Английского.\n• Поправил оформление проекта.",
+  "notes": "Реализация полной поддержки геймпада",
   "repo": "klon008/princess-survival",
-  "downloadUrl": "https://github.com/klon008/princess-survival/releases/download/v1.1.00/PrincessSurvival-1.1.00-win64.zip"
+  "downloadUrl": "https://github.com/klon008/princess-survival/releases/download/v1.1.01/PrincessSurvival-1.1.01-win64.zip"
 }
