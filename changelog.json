@@ -1,5 +1,13 @@
 [
   {
+    "version": "1.1.01",
+    "date": "2026-12-21",
+    "title": "Реализация полной поддержки геймпада",
+    "added": [],
+    "changed": [],
+    "fixed": []
+  },
+  {
     "version": "1.1.00",
     "date": "2026-12-20",
     "title": "English language",
