@@ -1,13 +1,13 @@
 {
   "game": "Princess Survival",
-  "version": "1.1.01",
+  "version": "1.1.02",
   "channel": "stable",
-  "publishedAt": "2026-12-21T12:36:03.0925412Z",
-  "zip": "PrincessSurvival-1.1.01-win64.zip",
-  "sizeBytes": 653633798,
-  "sha256": "91b1ec9c8448b43940ba1d2056a169fac9e71bc7ada084bdf6873e91f7e91771",
+  "publishedAt": "2026-12-23T07:33:12.2041512Z",
+  "zip": "PrincessSurvival-1.1.02-win64.zip",
+  "sizeBytes": 691248609,
+  "sha256": "2be1d50e6a0b339e2f1790009a68b260811b2c2e48f097dbbcbb8566f76da70d",
   "exe": "Princess Survival.exe",
-  "notes": "Реализация полной поддержки геймпада",
+  "notes": "Хотфикс патч\n\nИзменено\n• Небольшие мелкие изменения.\n• В основном багфиксы ошибок в коде, которые я оставлял на потом.",
   "repo": "klon008/princess-survival",
-  "downloadUrl": "https://github.com/klon008/princess-survival/releases/download/v1.1.01/PrincessSurvival-1.1.01-win64.zip"
+  "downloadUrl": "https://github.com/klon008/princess-survival/releases/download/v1.1.02/PrincessSurvival-1.1.02-win64.zip"
 }
