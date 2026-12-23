@@ -1,13 +1,13 @@
 {
   "game": "Princess Survival",
-  "version": "1.1.02",
+  "version": "1.1.03",
   "channel": "stable",
-  "publishedAt": "2026-12-23T07:33:12.2041512Z",
-  "zip": "PrincessSurvival-1.1.02-win64.zip",
-  "sizeBytes": 691248609,
-  "sha256": "2be1d50e6a0b339e2f1790009a68b260811b2c2e48f097dbbcbb8566f76da70d",
+  "publishedAt": "2026-12-23T15:41:53.1144787Z",
+  "zip": "PrincessSurvival-1.1.03-win64.zip",
+  "sizeBytes": 695092646,
+  "sha256": "4749b6d28c237a5e1d336339c12e131faf262793b49ec8e3e6449f9a07a64e82",
   "exe": "Princess Survival.exe",
-  "notes": "Хотфикс патч\n\nИзменено\n• Небольшие мелкие изменения.\n• В основном багфиксы ошибок в коде, которые я оставлял на потом.",
+  "notes": "Хотфикс\n\nИзменено\n• Выложил нарабокти Дома с приведениями. К сожалению боевая система слишком сложная - не осилил в реализации.\n• Поправил Рыболовный пляж, после прохождения сюжета.\n• Небольшие хотфиксы багов.",
   "repo": "klon008/princess-survival",
-  "downloadUrl": "https://github.com/klon008/princess-survival/releases/download/v1.1.02/PrincessSurvival-1.1.02-win64.zip"
+  "downloadUrl": "https://github.com/klon008/princess-survival/releases/download/v1.1.03/PrincessSurvival-1.1.03-win64.zip"
 }
