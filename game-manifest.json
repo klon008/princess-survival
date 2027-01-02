@@ -1,13 +1,13 @@
 {
   "game": "Princess Survival",
-  "version": "1.1.07",
+  "version": "1.1.09",
   "channel": "stable",
-  "publishedAt": "2026-12-31T16:47:46.3478915Z",
-  "zip": "PrincessSurvival-1.1.07-win64.zip",
-  "sizeBytes": 705688840,
-  "sha256": "5ff8ad6ffb47620fcdb4efaf5081445bc173dc15c4bfb91de568be11bfc3aa29",
+  "publishedAt": "2027-01-02T11:24:26.3286923Z",
+  "zip": "PrincessSurvival-1.1.09-win64.zip",
+  "sizeBytes": 705805922,
+  "sha256": "f4c84d8b00f3339f28f29eef256907984c12922dd08e2d269df0f1e0389c7e3a",
   "exe": "Princess Survival.exe",
-  "notes": "Небольшие хот фиксы\n\nИзменено\n• Теперь предметы выпавшие показываются на мини-карте.\n• Снизил ХП у элит.",
+  "notes": "Реворка некроманта",
   "repo": "klon008/princess-survival",
-  "downloadUrl": "https://github.com/klon008/princess-survival/releases/download/v1.1.07/PrincessSurvival-1.1.07-win64.zip"
+  "downloadUrl": "https://github.com/klon008/princess-survival/releases/download/v1.1.09/PrincessSurvival-1.1.09-win64.zip"
 }
